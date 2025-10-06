@@ -1,0 +1,17 @@
+:root{
+  --cor-destaque:#ffff
+  --cor-gradiente-preto:linear-gradient
+{
+  margin:0;
+  padding:0;
+  font-family:roboto;
+}
+body{
+  display:flex;
+  justify-content:center;
+  aligntens:center
+  padding:16px,21px,18px,21px;
+  background:bar(--cor-gradiente-preto);
+  iteigta:100 vh.
+flex-direction:column,
+}
